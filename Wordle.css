@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Main keyboard container */
+.keyboard-container {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+
+}
+
+/* Letter section */
+.letter-keys {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Rows of letters */
+.row {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+}
+
+/* Special keys column */
+.special-keys {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Key styling */
+.key {
+    min-width: 40px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    background-color: #f7f7f7;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Wide keys */
+.key.wide {
+    min-width: 110px;
+}
+
+/* Active (pressed) state */
+.key.active {
+    background-color: #4caf50;
+    color: white;
+}
+
+
+.input-container {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    padding: 5px 5px 5px 5px;
+    margin-top: 2dvh;
+    gap: 1dvw;
+    border-style: solid;
+    border-color: #FFAA33 #FFAA33 #FFAA33 #FFAA33;
+    margin-left: 30dvw;
+    margin-right: 30dvw;
+}
+
+.input-container div {
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+    padding-bottom: 4dvh;
+    max-height: 4dvh;
+    width: 100%;
+    /*grid-column-gap: 16px;*/
+    font-size: 25px;
+    text-align: center;
+
+}
+
+
+.guess-container {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    padding: 5px 5px 5px 5px;
+    margin-top: 1dvh;
+    gap: 1dvw;
+    /*border-style: solid;*/
+    /*border-color: white white white white;*/
+
+    margin-left: 30dvw;
+    margin-right: 30dvw;
+}
+
+.guess-container div {
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+    padding-bottom: 4dvh;
+    max-height: 4dvh;
+    /*grid-column-gap: 16px;*/
+    /*font-size: 20px; !important;*/
+    text-align: center;
+    font-size: 25px;
+
+
+}
+
+
+
